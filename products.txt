@@ -1,0 +1,7 @@
+E-Commerce Product List
+
+P001 | Laptop     | $850.00
+P002 | Keyboard   | $35.00
+P003 | Mouse      | $20.00
+P004 | Monitor    | $180.00
+P005 | Headphones | $45.00
